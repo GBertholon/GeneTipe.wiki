@@ -1,4 +1,3 @@
-# Comment tester le code ?
 Comme il arrive toujours qu'il y ait des bugs dans la première version d'un programme, il faut tester ce qu'on fait pour qu'au minimum le code compile ^^
 
 Par contre pour bien le faire c'est pas aussi simple que ça peut en avoir l'air.
