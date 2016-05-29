@@ -9,6 +9,6 @@ Du coup voici la marche à suivre pour tester le code :
 
 2. Exécuter `$ ocaml` dans le dossier GeneTipe (IMPORTANT!) pour lancer un interpréteur toplevel OCaml avec les modules de GeneTipe chargés
 
-3. Faire des tests en oubliant pas que les fonctions dans le module A s'appelle `A.le_nom_de_la_fonction`
+3. Faire des tests en oubliant pas que les fonctions dans le module A s'appellent `A.le_nom_de_la_fonction`
 
 Pour ajouter un module à GeneTipe il suffit de l'ajouter dans la liste GeneTipe.mllib
