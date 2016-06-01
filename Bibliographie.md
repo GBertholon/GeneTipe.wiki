@@ -1,0 +1,1 @@
+**A Field Guide to Genetic Programming** (Riccardo Poli, William B. Langdon, Nicholas F. McPhee) : http://dces.essex.ac.uk/staff/rpoli/gp-field-guide/A_Field_Guide_to_Genetic_Programming.pdf
