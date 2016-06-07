@@ -3,3 +3,5 @@
 **Genetic Programming for Symbolic Regression** (Chi Zhang) : http://web.eecs.utk.edu/~czhang24/projects/cs528_Project2_Zhang.pdf
 
 **Symbolic Regression of Implicit Equations** (Michael Schmidt, Hod Lipson) : http://www.genetic-programming.org/hc2010/4-Schmidt-Natural-Laws/Schmidt-Implicit-Equations-GPTP-7-Paper.pdf
+
+**Métaheuristiques** (Patrick Siarry) : https://books.google.fr/books?id=kDg5AwAAQBAJ&pg=PR8&lpg=PR8&dq=regression+symbolique+algorithme+g%C3%A9n%C3%A9tique&source=bl&ots=lNEc2Trtw1&sig=PV2vuKn0EDuxYABIFnuSVFLDn-w&hl=fr&sa=X&ved=0ahUKEwjijK6KnZbNAhWHK8AKHQbEClIQ6AEINDAE#v=onepage&q=regression%20symbolique%20algorithme%20g%C3%A9n%C3%A9tique&f=false
