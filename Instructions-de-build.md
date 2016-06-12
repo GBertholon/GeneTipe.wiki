@@ -5,7 +5,8 @@ Le projet GeneTipe possède une dépendance vers Yojson. Pensez à l'installer a
 Pour compiler le projet, rien de plus simple si les prérequis sont remplis. Il suffit de lancer `$ make`. Notez qu'ainsi deux programmes et la documentation sont automatiquement générés.
 
 Les programmes sont genpts et genetipe. Pour apprendre comment les utiliser exécutez `./genpts --help` ou `./genetipe --help`.
-Une utilisation typique consistera à combiner les deux via un pipe (|) :
+
+Une utilisation typique consistera à combiner les deux via un pipe :
 `$ ./genpts "(x*x)+2" | ./genetipe params.json`
 
 # Comment tester dans un interpréteur toplevel
