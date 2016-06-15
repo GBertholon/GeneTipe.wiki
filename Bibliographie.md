@@ -7,3 +7,5 @@
 **Métaheuristiques** (Patrick Siarry) : https://books.google.fr/books?id=kDg5AwAAQBAJ&pg=PR8&lpg=PR8&dq=regression+symbolique+algorithme+g%C3%A9n%C3%A9tique&source=bl&ots=lNEc2Trtw1&sig=PV2vuKn0EDuxYABIFnuSVFLDn-w&hl=fr&sa=X&ved=0ahUKEwjijK6KnZbNAhWHK8AKHQbEClIQ6AEINDAE#v=onepage&q=regression%20symbolique%20algorithme%20g%C3%A9n%C3%A9tique&f=false
 
 **Statistical  Exploratory  Analysis  of Genetic Algorithms** (Andrew Czarn, Cara MacNish, Kaipillil Vijayan, Berwin Turlach, and Ritu Gupta) : http://sci2s.ugr.es/keel/pdf/specific/articulo/ieee-tec-2004-analysis-aes.pdf
+
+http://deptinfo.unice.fr/twiki/pub/Minfo04/IaDecision0405/Prsentationdesalgorithmesgntiquesetdeleursapplicationsenconomie_P.pdf
