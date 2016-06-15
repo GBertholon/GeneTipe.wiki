@@ -8,4 +8,7 @@
 
 **Statistical  Exploratory  Analysis  of Genetic Algorithms** (Andrew Czarn, Cara MacNish, Kaipillil Vijayan, Berwin Turlach, and Ritu Gupta) : http://sci2s.ugr.es/keel/pdf/specific/articulo/ieee-tec-2004-analysis-aes.pdf
 
-http://deptinfo.unice.fr/twiki/pub/Minfo04/IaDecision0405/Prsentationdesalgorithmesgntiquesetdeleursapplicationsenconomie_P.pdf
+**Présentation des algorithmes génétiques et de leurs applications en
+économiehttp** (Thomas Vallée, Murat Yıldızo
+ ̆
+glu) ://deptinfo.unice.fr/twiki/pub/Minfo04/IaDecision0405/Prsentationdesalgorithmesgntiquesetdeleursapplicationsenconomie_P.pdf
