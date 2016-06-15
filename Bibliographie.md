@@ -10,3 +10,5 @@
 
 **Présentation des algorithmes génétiques et de leurs applications en
 économiehttp** (Thomas Vallée, Murat Yıldızoglu) : http://deptinfo.unice.fr/twiki/pub/Minfo04/IaDecision0405/Prsentationdesalgorithmesgntiquesetdeleursapplicationsenconomie_P.pdf
+
+**A Global Convergence Proof for a Class of Genetic Algorithms** (Richard F. Hartl) : http://prolog.univie.ac.at/research/publications/downloads/Har_1990_78.pdf
