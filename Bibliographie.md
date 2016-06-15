@@ -12,3 +12,7 @@
 économiehttp** (Thomas Vallée, Murat Yıldızoglu) : http://deptinfo.unice.fr/twiki/pub/Minfo04/IaDecision0405/Prsentationdesalgorithmesgntiquesetdeleursapplicationsenconomie_P.pdf
 
 **A Global Convergence Proof for a Class of Genetic Algorithms** (Richard F. Hartl) : http://prolog.univie.ac.at/research/publications/downloads/Har_1990_78.pdf
+
+**Convergence Analysis of Canonical Genetic Algorithms** (Günter Rudolph) : https://ls11-www.cs.uni-dortmund.de/people/rudolph/publications/papers/TNN5.1.pdf
+
+**A Markov Chain Analysis of Genetic Algorithms with a State Dependent Fitness Function** (Herbert Dawid) : http://www.complex-systems.com/pdf/08-6-2
