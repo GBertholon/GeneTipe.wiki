@@ -7,7 +7,7 @@ Pour compiler le projet, rien de plus simple si les prérequis sont remplis. Il 
 Les programmes sont genpts et genetipe. Pour apprendre comment les utiliser exécutez `./genpts --help` ou `./genetipe --help`.
 
 Une utilisation typique consistera à combiner les deux via un pipe :
-`$ ./genpts "(x*x)+2" | ./genetipe params.json`
+`$ ./genpts "(x*x)+2" | ./genetipe config/symbolic_regression.json`
 
 # Générer la documentation
 
