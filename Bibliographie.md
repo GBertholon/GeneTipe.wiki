@@ -25,3 +25,6 @@
 **Can A Machine Replace Humans In Building Regular Expressions? A Case Study** (Alberto Bartoli, Andrea De Lorenzo, Eric Medvet, Fabiano Tarlao) : http://www.human-competitive.org/sites/default/files/bartoli-delorenzo-medvet-tarlao-is-paper.pdf
 
 **Inference of Regular Expressions for Text Extraction from Examples** (Alberto Bartoli, Andrea De Lorenzo, Eric Medvet, Fabiano Tarlao) : http://www.human-competitive.org/sites/default/files/bartoli-delorenzo-medvet-tarlao-tkde-paper.pdf
+
+**An automatic generation of textual pattern rules for digital content filters proposal, using grammatical evolution genetic programming** (Vitor Basto-Fernandes, Iryna Yevseyeva, Rafael Z. Frantz, Carlos Grilo, Noemí
+Pérez Díazd, Michael Emmerich) : www.sciencedirect.com/science/article/pii/S2212017314002576
