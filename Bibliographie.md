@@ -1,5 +1,7 @@
 **A Field Guide to Genetic Programming** (Riccardo Poli, William B. Langdon, Nicholas F. McPhee) : http://dces.essex.ac.uk/staff/rpoli/gp-field-guide/A_Field_Guide_to_Genetic_Programming.pdf
 
+**Genetic Programming as a Means for Programming Computers by Natural Selection** (John R. Koza) : http://www.genetic-programming.com/jkpdf/scjournallong.pdf
+
 **Dynamic limits for bloat control in genetic programming and a review of past and current bloat theories** (Sara Silva, Ernesto Costa) : article normalement payant... Utilisez SciHub -> http://link.springer.com.sci-hub.io/content/pdf/10.1007%2Fs10710-008-9075-9.pdf
 
 # Régression symbolique
