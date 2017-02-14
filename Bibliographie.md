@@ -23,6 +23,8 @@
 
 **A Markov Chain Analysis of Genetic Algorithms with a State Dependent Fitness Function** (Herbert Dawid) : http://www.complex-systems.com/pdf/08-6-2
 
+**No Free Lunch Theorems for Optimization** (David H. Wolpert and William G. Macready) : http://ti.arc.nasa.gov/m/profile/dhw/papers/78.pdf
+
 # Recherche d'expression régulières
 **Regular Expression Matching Can Be Simple And Fast (but is slow in Java, Perl, PHP, Python, Ruby, ...)** (Russ Cox) : https://swtch.com/~rsc/regexp/regexp1.html
 
