@@ -46,7 +46,7 @@ Je me propose ensuite d'étudier l’influence du choix des paramètres et opér
 
 Je prévois premièrement de coder avec mon binôme un système générique et facilement paramétrable d’algorithme génétique en OCaml.
 Je compte ensuite me concentrer uniquement sur le problème de la recherche d'expression régulière.
-Il faudra alors programmer les opérateurs génétiques apropriés puis produire des tests qui consisteront en deux lots d'exemples et de contre-exemple afin valider la solution sur des données différentes de l'entrée et donc de vérifier la pertinence des résultats.
+Il faudra alors programmer les opérateurs génétiques apropriés puis produire des tests qui consisteront en deux lots d'exemples et de contre-exemple afin de valider la solution sur des données différentes de l'entrée et donc de vérifier la pertinence des résultats.
 Je pense alors étudier l’influence du choix des paramètres sur les individus générés pour essayer d’optimiser les résultats et éventuellement ajouter la méthode diviser pour régner pour les alternatives.
 
 
