@@ -18,7 +18,7 @@ La simulation de l'évolution d'une population nécessite de représenter les in
 
 L'algorithme consiste à faire évoluer une population initiale choisie pour être représentative de l'espace de recherche en construisant itérativement de nouvelles générations par mutations et recombinaisons entre individus parmi les mieux adaptés. La réponse au problème d'optimisation est le meilleur individu de la dernière génération **[2 figure 4, 3 partie I]**. Les opérateurs génétiques (initialisation, mutation, recombinaison et méthode de sélection) dépendent fortement du problème et il en existe de nombreuses variantes **[3 partie II]**. 
 
-Bien qu'ils apportent empiriquement des résultats satisfaisants pouvant rivaliser avec des solutions basées sur une recherche conventionelle **[4]**, les algorithmes génétiques n'offrent que peu de garanties théoriques sur leur convergence vers un maximum global. En effet, si l'algorithme converge nécessairement dans le cas où le meilleur individu est conservé d'une génération à l'autre **[5]**, rien n'indique que dans ce cas la vitesse de convergence soit acceptable et que le résultat en temps limité soit meilleur que celui d'une recherche purement aléatoire.
+Bien qu'ils apportent empiriquement des résultats satisfaisants pouvant rivaliser avec des solutions basées sur une recherche conventionnelle **[4]**, les algorithmes génétiques n'offrent que peu de garanties théoriques sur leur convergence vers un maximum global. En effet, si l'algorithme converge nécessairement dans le cas où le meilleur individu est conservé d'une génération à l'autre **[5]**, rien n'indique que dans ce cas la vitesse de convergence soit acceptable et que le résultat en temps limité soit meilleur que celui d'une recherche purement aléatoire.
 
 Le problème du _bloat_, c'est-à-dire le remplissage de la totalité de la population par des individus proches d'un même maximum local, peut fortement freiner l'évolution. Des solutions à ce problème ont été développées pour assurer une certaine diversité de la population **[6]**, comme l'ajout d'individus formés de manière aléatoire à chaque génération.
 
@@ -31,7 +31,7 @@ Dans le cadre de la recherche d’expression régulière, l’objectif est de tr
 
 ## Problématique retenue
 
-Les algorithmes génétiques sont un pilier des métaheuristiques et plus généralement des algorithmes d'optimisation.
+Les algorithmes génétiques sont un pilier des méta-heuristiques et plus généralement des algorithmes d'optimisation.
 
 L'implémentation d'un algorithme génétique ouvre de nombreuses perspectives d'exploitation et d'expérimentation. Le paramétrage est délicat et dépend du problème traité.
 
