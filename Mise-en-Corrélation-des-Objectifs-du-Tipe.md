@@ -1,25 +1,13 @@
 ## Positionnement thématique
-
-
 INFORMATIQUE (Informatique pratique), INFORMATIQUE (Informatique Théorique). MATHEMATIQUES (Mathématiques appliquées)
 
 ## Mots clés
-
-
-Algorithme génétique
-Genetic algorithm
-
-Fonction d'adéquation
-Fitness Function
-
-Enjambement
-Crossover
-
-Mutation
-Mutation
-
-Régression symbolique
-Symbolic regression
+* Algorithme génétique = Genetic algorithm
+* Fonction d'adéquation = Fitness Function
+* Enjambement = Crossover
+* Mutation = Mutation
+* Régression symbolique = Symbolic regression _(G. Pauvert)_
+* Expression régulière = Regular expression _(G. Bertholon)_
 
 ## Bibliographie commentée
 
@@ -47,7 +35,7 @@ Parallèlement, l’utilisation des algorithmes génétiques dans la recherche d
 Les algorithmes génétiques sont un pilier de l'algorithmie stochastique et de l'intelligence artificielle.
 L'implémentation d'un algorithme génétique peut prendre de nombreuses formes et son utilisation offre de nombreuses possibilités. Le paramétrage est délicat et dépend du problème traité.
 
-## Objectif du TIPE
+## Objectif du TIPE (G. Pauvert)
 
 Je prévois de coder un système générique et facilement paramétrable d’algorithme génétique en OCaml avec mon binôme et de l’utiliser pour réaliser la régression symbolique d'un set de points donné.
 Je me propose ensuite d'étudier l’influence du choix des paramètres et opérateurs génétiques sur les individus générés pour essayer d’optimiser les résultats de mes expériences sur la régression symbolique.
