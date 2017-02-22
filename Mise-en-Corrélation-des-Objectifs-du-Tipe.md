@@ -4,23 +4,23 @@ INFORMATIQUE (Informatique pratique), INFORMATIQUE (Informatique Théorique). MA
 ## Mots clés
 * Algorithme génétique = Genetic algorithm
 * Fonction d'adéquation = Fitness Function
-* Enjambement = Crossover
+* Enjambement/Recombinaison = Crossover
 * Mutation = Mutation
 * Régression symbolique = Symbolic regression _(G. Pauvert)_
 * Expression régulière = Regular expression _(G. Bertholon)_
 
 ## Bibliographie commentée
 
-En 1859, Charles Darwin établit un modèle pour expliquer l'évolution des formes biologiques basé sur le principe de sélection naturelle. L'adéquation d'un individu à son environnement détermine la probabilité avec laquelle ses caractéristiques sont transmises à la génération suivante, avec une éventuelle modification ou recombinaison **[1]**. Cette évolution probabiliste peut facilement s'adapter à un problème d'optimisation informatique en simulant le processus naturel. John Holland a ainsi initié les algorithmes génétiques dans son œuvre Adaptation in Natural and Artificial Systems publiée en 1975 **[2]**.
+En 1859, Charles Darwin établit un modèle pour expliquer l'évolution des formes biologiques basé sur le principe de sélection naturelle. L'adéquation d'un individu à son environnement détermine la probabilité avec laquelle ses caractéristiques sont transmises à la génération suivante, avec une éventuelle modification ou recombinaison **[1]**. Cette évolution probabiliste peut facilement s'adapter à un problème d'optimisation informatique en simulant le processus naturel. John Holland a ainsi initié les algorithmes génétiques dans son œuvre _Adaptation in Natural and Artificial Systems_ publiée en 1975 **[2]**.
 
 La simulation de l'évolution d'une population nécessite de représenter les individus à l'aide d'une structure de données adaptée au problème traité (arbre, séquence binaire, etc **[3 chapitres 6-7]**) et de choisir une fonction d'adéquation permettant d'évaluer les individus selon les critères établis par les contraintes du problème. Le problème se ramène à une recherche de maximum pour cette fonction sur l'ensemble des individus.
 
 L'algorithme consiste à faire évoluer une population initiale choisie pour être représentative de l'espace de recherche en construisant itérativement de nouvelles générations par mutations et enjambements entre individus parmi les mieux adaptés **[3 partie II]**. La réponse au problème d'optimisation est le meilleur individu de la dernière génération. Les opérateurs génétiques (initialisation, mutation, enjambement et méthode de sélection) dépendent fortement du problème et il en existe de nombreuses variantes **[3 partie II]**. 
 
 Bien qu'ils apportent empiriquement des résultats satisfaisants pouvant rivaliser avec des solutions basées sur une recherche manuelle **[4]**, les algorithmes génétiques n'offrent que peu de garanties théoriques sur leur convergence vers un maximum global. En effet, si l'algorithme converge nécessairement dans le cas où le meilleur individu est conservé d'une génération à l'autre **[5]**, rien n'indique que dans ce cas la vitesse de convergence soit acceptable et que le résultat en temps limité soit meilleur que celui d'une recherche purement aléatoire.
-Le problème du bloat, c'est-à-dire le remplissage de la totalité de la population par des individus proches d'un même maximum local, peut fortement freiner l'évolution. Des solutions à ce problème ont été développées pour assurer une certaine diversité de la population **[6]**, comme l'ajout d'individus formés de manière aléatoire à chaque génération.
+Le problème du _bloat_, c'est-à-dire le remplissage de la totalité de la population par des individus proches d'un même maximum local, peut fortement freiner l'évolution. Des solutions à ce problème ont été développées pour assurer une certaine diversité de la population **[6]**, comme l'ajout d'individus formés de manière aléatoire à chaque génération.
 
-Le domaine d'application des algorithmes génétiques est très varié, ils permettent par exemple de concevoir des filtres électroniques ou de créer des programmes de manière automatisée **[3 chapitres 12,4]**. Cependant, le No Free Lunch theorem montre qu'il est impossible de trouver des opérateurs génétiques performants pour tous les problèmes à la fois.
+Le domaine d'application des algorithmes génétiques est très varié, ils permettent par exemple de concevoir des filtres électroniques ou de créer des programmes de manière automatisée **[3 chapitres 12,4]**. Cependant, le _No Free Lunch theorem_ montre qu'il est impossible de trouver des opérateurs génétiques performants pour tous les problèmes à la fois.
 
 Appliqué à la régression symbolique, un algorithme génétique permet d'approximer un nuage de points par une fonction obtenue en cherchant à minimiser les écarts verticaux des points à sa courbe représentative. L'implémentation nécessite le choix d'un set d'opérateurs mathématiques servant à former les expressions symboliques et de nombreux paramètres influant sur le déroulement du programme **[7]**.
 L'utilisation de le régression symbolique pour la modélisation de séries temporelles permet d'effectuer des prévisions stochastiques, notamment dans le domaine de l'économie (bourse, etc.) **[8]**.
@@ -35,10 +35,12 @@ Parallèlement, l’utilisation des algorithmes génétiques dans la recherche d
 Les algorithmes génétiques sont un pilier de l'algorithmie stochastique et de l'intelligence artificielle.
 L'implémentation d'un algorithme génétique peut prendre de nombreuses formes et son utilisation offre de nombreuses possibilités. Le paramétrage est délicat et dépend du problème traité.
 
-## Objectif du TIPE (G. Pauvert)
+## Objectifs du TIPE (G. Pauvert)
 
 Je prévois de coder un système générique et facilement paramétrable d’algorithme génétique en OCaml avec mon binôme et de l’utiliser pour réaliser la régression symbolique d'un set de points donné.
 Je me propose ensuite d'étudier l’influence du choix des paramètres et opérateurs génétiques sur les individus générés pour essayer d’optimiser les résultats de mes expériences sur la régression symbolique.
+
+
 
 ## Références bibliographiques
 
