@@ -31,8 +31,9 @@ Dans le cadre de la recherche d’expression régulière, l’objectif est de tr
 
 ## Problématique retenue
 
-Les algorithmes génétiques sont un pilier de l'algorithmie stochastique et de l'intelligence artificielle.
-L'implémentation d'un algorithme génétique peut prendre de nombreuses formes et son utilisation offre de nombreuses possibilités. Le paramétrage est délicat et dépend du problème traité.
+Les algorithmes génétiques sont un pilier des métaheuristiques et plus généralement des algorithmes d'optimisation.
+
+L'implémentation d'un algorithme génétique ouvre de nombreuses perspectives d'exploitation et d'expérimentation. Le paramétrage est délicat et dépend du problème traité.
 
 
 ## Objectifs du TIPE (G. Pauvert)
