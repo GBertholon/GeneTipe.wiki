@@ -1,3 +1,5 @@
+# CETTE PAGE N'EST PLUS MISE A JOUR. VEUILLEZ CONSULTER LE FICHIER README.md A LA RACINE DU PROJET EN REMPLACEMENT
+
 # Prérequis
 Le projet GeneTipe possède une dépendance vers Yojson. Pensez à l'installer avant de compiler sinon le build renverra une erreur. De plus ocamlfind et ocamlbuild sont tous les deux nécessaire pour compiler. 
 
